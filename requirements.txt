@@ -1,0 +1,4 @@
+﻿django
+google-generativeai
+PyPDF2
+python-dotenv
